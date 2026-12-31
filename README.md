@@ -173,3 +173,7 @@ modinfo -n em28xx cx231xx
 
 To check the libraries without the card, add `--test` to the run command. You
 should see colour bars and be able to record them.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
