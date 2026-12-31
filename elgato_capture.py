@@ -309,7 +309,7 @@ def run_window(test):
 
     class Window(Gtk.Window):
         def __init__(self):
-            super().__init__(title="Elgato Capture")
+            super().__init__(title="Nate's Elgato for Linux")
             self.set_default_size(760, 640)
             self.pipeline = None
             self.card = None

@@ -1,4 +1,4 @@
-# Elgato Capture (Linux)
+# Nate's Elgato for Linux
 
 Records from an Elgato Video Capture card (the analog-to-USB stick for VHS,
 camcorders and old consoles) to MP4.
@@ -11,7 +11,7 @@ has not been seen working here.
 
 1. Plug the card into USB and connect your source (composite or S-Video, plus
    the red and white audio leads).
-2. Open **Elgato Capture** on the Desktop. Start the tape or camera.
+2. Open **Nate's Elgato for Linux** on the Desktop. Start the tape or camera.
 3. Pick the input, press **Record**, press **Stop**.
 
 Recordings go to `~/Videos/Elgato`.
@@ -117,7 +117,7 @@ computer it was written on. Everything is in `elgato_capture.py`.
 ## Arch and NixOS
 
 **Neither has been tried.** Copy `elgato_capture.py` to the other computer and
-run it from a terminal. The "Elgato Capture" Desktop shortcut and the
+run it from a terminal. The "Nate's Elgato for Linux" Desktop shortcut and the
 `~/elgato-capture` paths above belong to the original computer.
 
 ### Arch
